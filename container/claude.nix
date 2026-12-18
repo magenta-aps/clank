@@ -38,8 +38,10 @@
           # DISABLE_ERROR_REPORTING and DISABLE_TELEMETRY.
           CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC = "1";
         };
-        # Default to the best model
-        model = "opus[1m]";
+        # Default to a better model
+        model = "opus";
+        effortLevel = "high";
+        autoCompactWindow = 1000000;
         # yolo
         permissions.defaultMode = "bypassPermissions";
         skipDangerousModePermissionPrompt = true;
